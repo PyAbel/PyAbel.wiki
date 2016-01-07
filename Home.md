@@ -1,3 +1,22 @@
 PyAbel provides functions for the forward and inverse [Able transforms](https://en.wikipedia.org/wiki/Abel_transform) in Python. The forward Abel transform (frequently referred to as ``fabel`` in PyAbel) takes a slice of a cylindrically symmetric 3D object and provides the 2D projection of that object. The inverse abel transform (frequently referred to as ``iabel`` in PyAbel) takes a 2D projection and reconstructs a slice of the cylindrically symmetric 3D distribution.
 
-Inverse Abel transforms play an important role in analyzing the projections of [angle-resolved photoelectron/photoion spectra](https://en.wikipedia.org/wiki/Photofragment-ion_imaging), plasma plumes, and flames.  
+Inverse Abel transforms play an important role in analyzing the projections of [angle-resolved photoelectron/photoion spectra](https://en.wikipedia.org/wiki/Photofragment-ion_imaging), plasma plumes, and flames.
+
+The numerical Abel transform is computationally intensive, and a basic numerical integration of the analytical equations does not reliably converge. Consequently, numerous algorithms have been developed in order to approximate the Abel transform in a reliable and efficient manner. So far, PyAbel includes the following transform methods:
+
+1. The ``BASEX`` method of Dribinski and co-workers, which uses a Gaussian basis set to provide a quick, robust transform. This is one of the de facto standard methods in photoelectron/photoion spectroscopy.
+
+2. The ``hansenlaw`` recursive method of Hansen and Law, which provides an extremely fast transform with low centerline noise.
+
+3. The ``direct`` numerical integration of the analytical Abel transform equations, which is implemented in Cython for efficiency. In general, while the forward Abel transform is useful, the inverse Abel transform requires very fine sampling of features (lots of pixels in the image) for good convergence to the analytical result, and is included mainly for comparison purposes. 
+
+4. The ``three_point`` method of Dasch and co-workers. 
+
+5. (Planned implementation) The ``fourierhankel`` method, which is computationally efficient, but contains significant centerline noise and is known to introduce artifacts.
+
+6. (Planned implementation) The ``onionpeeling`` method.
+
+7. (Planned implementation) The ``POP`` (polar onion peeling) method. POP projects the image onto a basis set of Legendre polynomial-based functions, which can greatly reduce the noise in the reconstruction. However, this method only applies to images that contain features at constant radii. I.e., it works for the spherical shells seen in photoelectron/ion spectra, but not for flames.
+
+<Still need to include links to the references and links to the other wiki pages.>
+ 
