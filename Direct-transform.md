@@ -1,0 +1,1 @@
+The "direct" transform methods complete the forward and inverse abel transform by simple numerical integration of the analytical Abel transform equations. 
