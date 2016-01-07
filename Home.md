@@ -1,3 +1,3 @@
 Welcome to the PyAbel wiki!
 
-...there is not much here yet...
+Here we plan to include background information on the Abel transform methods employed in this package. 
