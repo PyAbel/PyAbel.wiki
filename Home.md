@@ -10,7 +10,7 @@ The numerical Abel transform is computationally intensive, and a basic numerical
 
 3. The ``direct`` numerical integration of the analytical Abel transform equations, which is implemented in Cython for efficiency. In general, while the forward Abel transform is useful, the inverse Abel transform requires very fine sampling of features (lots of pixels in the image) for good convergence to the analytical result, and is included mainly for comparison purposes. 
 
-4. The ``three_point`` method of Dasch and co-workers. 
+4. The ``three_point`` method of Dasch and co-workers, which provides a fast and robust transform by exploiting the observation that underlying radial distribution is primarily determined from changes in the line-of-sight projection data in the neighborhood of each radial data point. This technique works very well in cases where the real difference between adjacent projections is much greater than the noise in the projections (i.e. where the raw data is not oversampled).
 
 5. (Planned implementation) The ``fourierhankel`` method, which is computationally efficient, but contains significant centerline noise and is known to introduce artifacts.
 
