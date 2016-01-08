@@ -14,9 +14,9 @@ The numerical Abel transform is computationally intensive, and a basic numerical
 
 5. (Planned implementation) The ``fourierhankel`` method, which is computationally efficient, but contains significant centerline noise and is known to introduce artifacts.
 
-6. (Planned implementation) The ``onionpeeling`` method.
+6. (Planned implementation) The [``onionpeeling``](https://github.com/PyAbel/PyAbel/wiki/Onion-peeling) method.
 
-7. (Planned implementation) The ``POP`` (polar onion peeling) method. POP projects the image onto a basis set of Legendre polynomial-based functions, which can greatly reduce the noise in the reconstruction. However, this method only applies to images that contain features at constant radii. I.e., it works for the spherical shells seen in photoelectron/ion spectra, but not for flames.
+7. (Planned implementation) The [``POP``](https://github.com/PyAbel/PyAbel/wiki/Polar-onion-peeling) (polar onion peeling) method. POP projects the image onto a basis set of Legendre polynomial-based functions, which can greatly reduce the noise in the reconstruction. However, this method only applies to images that contain features at constant radii. I.e., it works for the spherical shells seen in photoelectron/ion spectra, but not for flames.
 
 <Still need to include links to the references and links to the other wiki pages.>
  
