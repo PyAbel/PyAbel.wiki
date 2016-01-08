@@ -5,7 +5,7 @@ The "Three Point" Abel transform method exploits the observation that the value 
 The projection data (raw data **P**) is expanded as a quadratic function of *r - r<sub>j</sub>* in the neighborhood of each data point in **P**. 
 In other words, *P'(r) = dP/dr* is estimated using a 3-point approximation (to the derivative), similar to central differencing.
 Doing so enables an analytical integration of the inverse Abel integral around each point *r<sub>j</sub>*. 
-The result of this integration can be expressed as a linear operator **D**, operating on the projection data **P** to give the underlying radial distribution **F**.
+The result of this integration is expressed as a linear operator **D**, operating on the projection data **P** to give the underlying radial distribution **F**.
 
 **When to use it**
 Dasch recommends this method based on its speed of implementation, robustness in the presence of sharp edges, and low noise.
