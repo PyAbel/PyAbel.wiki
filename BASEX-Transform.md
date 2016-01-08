@@ -3,3 +3,6 @@ The BASEX transform uses a basis set of gaussian-like functions that have a well
 http://scitation.aip.org/content/aip/journal/rsi/73/7/10.1063/1.1482156
 
 http://www-bcf.usc.edu/~reisler/assets/pdf/67.pdf
+
+Good information about interpreting the equations in the paper and implementing the up/down asymmetric transform:
+https://github.com/PyAbel/PyAbel/pull/54#issuecomment-164898116
