@@ -18,5 +18,5 @@ The numerical Abel transform is computationally intensive, and a basic numerical
 
 7. (Planned implementation) The [``POP``](https://github.com/PyAbel/PyAbel/wiki/Polar-onion-peeling) (polar onion peeling) method. POP projects the image onto a basis set of Legendre polynomial-based functions, which can greatly reduce the noise in the reconstruction. However, this method only applies to images that contain features at constant radii. I.e., it works for the spherical shells seen in photoelectron/ion spectra, but not for flames.
 
-<Still need to include links to the references and links to the other wiki pages.>
+Examples of use can be found [here](https://github.com/PyAbel/PyAbel/tree/master/examples).
  
