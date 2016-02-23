@@ -5,4 +5,19 @@ The Hansen and Law transform is the work of *E. W. Hansen and P.-L. Law* "Recurs
 From the abstract:
 >... new family of algorithms, principally for Abel in- version, that are recursive and hence computationally efficient. The methods are based on a linear, space-variant, state-variable model of the Abel transform. The model is the basis for deterministic algorithms, applicable when data are noise free, and least-squares estimation (Kalman filter) algorithms, which accommodate the noisy data case.
 
-The key advantage of the algorithm is its computational simplicity.
+The key advantage of the algorithm is its computational simplicity (see *how it works*, below). 
+
+**How it works**
+
+
+
+
+**Notes**
+The Hansen and Law algorithm was almost lost to the scientific community. It was rediscovered by Jason Gascooke ( Flinders University, South Australia) for use in his velocity-map image analysis and written up in his PhD thesis:
+ J. R. Gascooke PhD Thesis:
+  "Energy Transfer in Polyatomic-Rare Gas Collisions and Van Der Waals
+   Molecule Dissociation", Flinders University (2000).
+Unfortunately, not available in electronic format.
+
+
+It would be nice to maintain some historical acknowledgment.
