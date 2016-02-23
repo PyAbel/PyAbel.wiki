@@ -9,7 +9,7 @@ The key advantage of the algorithm is its computational simplicity that amounts 
 
 **How it works**
 
-Eq(1) and (2a) (to be inserted)
+
 
 The Hansen and Law method makes use of a coordinate transformation, which is used to model the Abel transform, and derive *reconstruction* filters. The Abel transform is treated as a system modelled by a set of linear differential equations. 
 
