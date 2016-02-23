@@ -5,10 +5,13 @@ The Hansen and Law transform is the work of *E. W. Hansen and P.-L. Law* "Recurs
 From the abstract:
 >... new family of algorithms, principally for Abel in- version, that are recursive and hence computationally efficient. The methods are based on a linear, space-variant, state-variable model of the Abel transform. The model is the basis for deterministic algorithms, applicable when data are noise free, and least-squares estimation (Kalman filter) algorithms, which accommodate the noisy data case.
 
-The key advantage of the algorithm is its computational simplicity (see *how it works*, below). 
+The key advantage of the algorithm is its computational simplicity that amounts to only a few lines of code (see *how it works*, below). 
 
 **How it works**
 
+The source distribution is axissymmetric <math>f(r)</math> is integrated along a "sight" line to produce the projection <math>g(R)</math>. The projection is related to the original function by the *forward* Abel transform:
+
+<math> g(R) = 2 &int;<sup>&infin;</sup><sub>R</sub> f(r) r dr / (r<sup>2</sup> - R<sup>2</sup>)<sup>1/2</sup> </math>
 
 
 
