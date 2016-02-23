@@ -18,6 +18,7 @@ The Hansen and Law method makes use of a coordinate transformation, which is use
 
 The algorithm iterates along each row of the image, starting at the out edge, and ending at the center.
 
+*(to be continued)*
 
 **Notes**
 The Hansen and Law algorithm was almost lost to the scientific community. It was rediscovered by Jason Gascooke ( Flinders University, South Australia) for use in his velocity-map image analysis and written up in his PhD thesis:
