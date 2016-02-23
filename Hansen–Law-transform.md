@@ -14,16 +14,17 @@ Eq(1) and (2a) (to be inserted)
 The Hansen and Law method makes use of a coordinate transformation, which is used to model the Abel transform, and derive *reconstruction* filters. The Abel transform is treated as a system modelled by a set of linear differential equations. 
 
 Forward transform:
-<math>x<sub>n+1</sub> = &Phi;<sub>n</sub> x<subn</sub> + &Gamma;<sub>n</sub> f<sub>n</sub></math>
+        <math>x<sub>n+1</sub> = &Phi;<sub>n</sub> x<subn</sub> + &Gamma;<sub>n</sub> f<sub>n</sub></math>
 
-
+Inverse transform:
+        <math>x<sub>n+1</sub> = &Phi;<sub>n</sub> x<subn</sub> + &Gamma;<sub>n</sub> g'<sub>n</sub></math>
 
 
 **Notes**
 The Hansen and Law algorithm was almost lost to the scientific community. It was rediscovered by Jason Gascooke ( Flinders University, South Australia) for use in his velocity-map image analysis and written up in his PhD thesis:
  J. R. Gascooke PhD Thesis:
-  "Energy Transfer in Polyatomic-Rare Gas Collisions and Van Der Waals
-   Molecule Dissociation", Flinders University (2000).
+  *"Energy Transfer in Polyatomic-Rare Gas Collisions and Van Der Waals
+   Molecule Dissociation"*, Flinders University (2000).
 Unfortunately, not available in electronic format.
 
 
