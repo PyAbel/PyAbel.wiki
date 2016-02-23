@@ -23,7 +23,7 @@ Inverse transform:
 
         <math>f<subn</sub> = C x<sub>n</sub></math>
 
-The Hansen and Law algorithm iterates along each row of an image, starting at the out edge, and ending at the center.
+The Hansen and Law algorithm iterates along each row of the image, starting at the out edge, and ending at the center.
 
 
 **Notes**
