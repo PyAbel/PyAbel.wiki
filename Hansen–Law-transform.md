@@ -9,8 +9,6 @@ The key advantage of the algorithm is its computational simplicity that amounts 
 
 **How it works**
 
-The source distribution is axissymmetric <math>f(r)</math> is integrated along a "sight" line to produce the projection <math>g(R)</math>. The projection is related to the original function by the *forward* Abel transform
-
 
 
 
