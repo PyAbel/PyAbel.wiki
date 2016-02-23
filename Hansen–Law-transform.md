@@ -1,4 +1,4 @@
-** Introduction **
+**Introduction**
 
 The Hansen and Law transform is the work of *E. W. Hansen and P.-L. Law* "Recursive methods for computing the Abel transform and its inverse" J. Opt. Soc. A**2*, 510-520 (1985) (http://dx.doi.org/10.1364/JOSAA.2.000510)
 
