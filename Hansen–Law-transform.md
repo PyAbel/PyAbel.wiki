@@ -16,12 +16,12 @@ The Hansen and Law method makes use of a coordinate transformation, which is use
 Forward transform: (replace math)
         <math>x<sub>n+1</sub> = &Phi;<sub>n</sub> x<subn</sub> + &Gamma;<sub>n</sub> f<sub>n</sub></math>
 
-                             <math>g<sub>n = C x<sub>n</sub></math>
+        <math>g<sub>n = C x<sub>n</sub></math>
 
 Inverse transform:
         <math>x<sub>n+1</sub> = &Phi;<sub>n</sub> x<subn</sub> + &Gamma;<sub>n</sub> g'<sub>n</sub><math>
 
-                           <math>f<subn</sub> = C x<sub>n</sub></math>
+        <math>f<subn</sub> = C x<sub>n</sub></math>
 
 The Hansen and Law algorithm iterates along each row of an image, starting at the out edge, and ending at the center.
 
