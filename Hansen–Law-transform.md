@@ -13,17 +13,10 @@ The key advantage of the algorithm is its computational simplicity that amounts 
 
 The Hansen and Law method makes use of a coordinate transformation, which is used to model the Abel transform, and derive *reconstruction* filters. The Abel transform is treated as a system modelled by a set of linear differential equations. 
 
-Forward transform: (replace math)
-        <math>x<sub>n+1</sub> = &Phi;<sub>n</sub> x<subn</sub> + &Gamma;<sub>n</sub> f<sub>n</sub></math>
+![hansenlaw-iteration](https://cloud.githubusercontent.com/assets/10932229/13251144/88f7a1d0-da82-11e5-8c09-7bf2dc4be830.png)
 
-        <math>g<sub>n = C x<sub>n</sub></math>
 
-Inverse transform:
-        <math>x<sub>n+1</sub> = &Phi;<sub>n</sub> x<subn</sub> + &Gamma;<sub>n</sub> g'<sub>n</sub><math>
-
-        <math>f<subn</sub> = C x<sub>n</sub></math>
-
-The Hansen and Law algorithm iterates along each row of the image, starting at the out edge, and ending at the center.
+The algorithm iterates along each row of the image, starting at the out edge, and ending at the center.
 
 
 **Notes**
