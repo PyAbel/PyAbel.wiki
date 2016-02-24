@@ -4,13 +4,13 @@ Inverse Abel transforms play an important role in analyzing the projections of [
 
 The numerical Abel transform is computationally intensive, and a basic numerical integration of the analytical equations does not reliably converge. Consequently, numerous algorithms have been developed in order to approximate the Abel transform in a reliable and efficient manner. So far, PyAbel includes the following transform methods:
 
-*1. The [``BASEX``](https://github.com/PyAbel/PyAbel/wiki/BASEX-Transform) method of Dribinski and co-workers, which uses a Gaussian basis set to provide a quick, robust transform. This is one of the de facto standard methods in photoelectron/photoion spectroscopy.
+1. * The [``BASEX``](https://github.com/PyAbel/PyAbel/wiki/BASEX-Transform) method of Dribinski and co-workers, which uses a Gaussian basis set to provide a quick, robust transform. This is one of the de facto standard methods in photoelectron/photoion spectroscopy.
 
 2. The [``hansenlaw``](https://github.com/PyAbel/PyAbel/wiki/Hansen%E2%80%93Law-transform) recursive method of Hansen and Law, which provides an extremely fast transform with low centerline noise.
 
 3. The [``direct``](https://github.com/PyAbel/PyAbel/wiki/Direct-transform) numerical integration of the analytical Abel transform equations, which is implemented in Cython for efficiency. In general, while the forward Abel transform is useful, the inverse Abel transform requires very fine sampling of features (lots of pixels in the image) for good convergence to the analytical result, and is included mainly for completeness and for comparison purposes. For the inverse Abel transform, other methods are generally more reliable. 
 
-*4. The [``three_point``](https://github.com/PyAbel/PyAbel/wiki/Three-point-transform) method of Dasch and co-workers, which provides a fast and robust transform by exploiting the observation that underlying radial distribution is primarily determined from changes in the line-of-sight projection data in the neighborhood of each radial data point. This technique works very well in cases where the real difference between adjacent projections is much greater than the noise in the projections (i.e. where the raw data is not oversampled).
+4. * The [``three_point``](https://github.com/PyAbel/PyAbel/wiki/Three-point-transform) method of Dasch and co-workers, which provides a fast and robust transform by exploiting the observation that underlying radial distribution is primarily determined from changes in the line-of-sight projection data in the neighborhood of each radial data point. This technique works very well in cases where the real difference between adjacent projections is much greater than the noise in the projections (i.e. where the raw data is not oversampled).
 
 5. (Planned implementation) The ``fourierhankel`` method, which is computationally efficient, but contains significant centerline noise and is known to introduce artifacts.
 
