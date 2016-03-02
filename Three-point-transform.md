@@ -1,3 +1,6 @@
+****Note: This page has been migrated to the PyAbel Documentation at https://pyabel.readthedocs.org. This page may be out of date!****
+
+
 **Introduction**
 
 The "Three Point" Abel transform method exploits the observation that the value of the Abel inverted data at any radial position ``r`` is primarily determined from changes in the projection data in the neighborhood of ``r``. This technique was developed by [Dasch, 1992 (Applied Optics, Vol 31, No 8, March 1992, Pg 1146-1152)](http://dx.doi.org/10.1364/AO.31.001146).
