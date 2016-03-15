@@ -1,3 +1,5 @@
+*Note:* the PyAbel wiki is out of date. Please see the documentation: http://pyabel.readthedocs.org/en/latest/readme_link.html
+
 PyAbel provides functions for the forward and inverse [Abel transforms](https://en.wikipedia.org/wiki/Abel_transform) in Python. The forward Abel transform takes a slice of a cylindrically symmetric 3D object and provides the 2D projection of that object. The inverse abel transform takes a 2D projection and reconstructs a slice of the cylindrically symmetric 3D distribution.
 
 Inverse Abel transforms play an important role in analyzing the projections of [angle-resolved photoelectron/photoion spectra](https://en.wikipedia.org/wiki/Photofragment-ion_imaging), plasma plumes, flames, and solar occultation.
