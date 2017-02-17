@@ -1,4 +1,4 @@
-**Note: This page has been migrated to the PyAbel Documentation at https://pyabel.readthedocs.org. This page may be out of date!**
+**Note: This page has been migrated to the PyAbel Documentation at https://pyabel.readthedocs.org. The following is out-of-date!**
 
 > PyAbel provides functions for the forward and inverse [Abel transforms](https://en.wikipedia.org/wiki/Abel_transform) in Python. The forward Abel transform takes a slice of a cylindrically symmetric 3D object and provides the 2D projection of that object. The inverse abel transform takes a 2D projection and reconstructs a slice of the cylindrically symmetric 3D distribution.
 
